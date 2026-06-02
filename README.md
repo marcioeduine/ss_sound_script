@@ -73,29 +73,22 @@ This will:
 
 int	main(void)
 {
-    try
-    {
-        // Initialise a kick drum sound
-        Sound	kick("kick");
-        
-        // Customise playback
-        kick.volume(0.8f).pitch(0.9f).loop(true);
-        
-        // Start playback
-        kick.play();
-        
-        std::cout << "Playing kick drum loop... Press Enter to stop." << std::endl;
-        std::cin.get();
-        
-        kick.stop();
-        
-        // Save to file
-        kick.save(); // Generates kick.wav
-        
-    } catch (const std::exception &e)
-    {
-        return (std::cerr << "[ ERROR ]: " << e.what() << std::endl, 1);
-    }
+	// Initialise a kick drum sound
+	Sound	kick("kick");
+
+	// Customise playback
+	kick.volume(0.8f).pitch(0.9f).loop(true);
+
+	// Start playback
+	kick.play();
+
+	std::cout << "Playing kick drum loop... Press Enter to stop." << std::endl;
+	std::cin.get();
+
+	kick.stop();
+
+	// Save to file
+	kick.save(); // Generates kick.wav
     return (0);
 }
 ```
@@ -130,4 +123,3 @@ piano.note("c4").play(); // Plays Middle C
 Created by **Ser Superior** (marcioeduine@gmail.com).
 Modified and maintained by **Ser Superior**.
 Uses **miniaudio** for audio backend support.
-# ss_sound_script
