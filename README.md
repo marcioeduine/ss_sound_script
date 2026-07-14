@@ -1,6 +1,6 @@
-# SS Sound Script
+# SS - Sound Script
 
-**SS Sound Script** is a high-performance C++ library designed for algorithmic sound synthesis and real-time audio playback. It provides a robust framework for generating a variety of percussive and melodic sounds from the ground up using mathematical functions, and playing them back with minimal latency.
+A high-performance C++ library designed for algorithmic sound synthesis and real-time audio playback. It provides a robust framework for generating a variety of percussive and melodic sounds from the ground up using mathematical functions, and playing them back with minimal latency.
 
 ## Features
 
